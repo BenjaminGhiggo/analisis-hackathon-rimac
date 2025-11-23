@@ -1,0 +1,9 @@
+numpy
+pandas
+seaborn
+matplotlib
+scikit-learn
+sagemaker>=3.0
+boto3
+psycopg2-binary
+python-dotenv
